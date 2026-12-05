@@ -9,7 +9,7 @@
 복잡한 IDE를 대체하기보다 서버에 접속해 파일을 찾고 수정하고, 명령을 실행하고, 상태를 확인하는 일상적인 원격 작업에 집중합니다.
 
 > [!IMPORTANT]
-> 최신 공개 버전은 `v0.1.1` 프리릴리스이며 설치 파일은 [GitHub Releases](https://github.com/q09009/sshland/releases/tag/v0.1.1)에서 받을 수 있습니다. 중요한 서버에서 사용하기 전에는 [보안 및 주의사항](#보안-및-주의사항)을 확인해주세요.
+> 최신 공개 버전은 `v0.1.2` 프리릴리스이며 설치 파일은 [GitHub Releases](https://github.com/q09009/sshland/releases/tag/v0.1.2)에서 받을 수 있습니다. 중요한 서버에서 사용하기 전에는 [보안 및 주의사항](#보안-및-주의사항)을 확인해주세요.
 
 ![파일관리자, 터미널, 서버 대시보드를 함께 연 sshland 작업 공간](docs/screenshots/dashboard-public.png)
 
@@ -73,12 +73,12 @@
 | macOS | 아직 검증하지 않았습니다. |
 | 원격 서버 | Linux 계열 SSH 서버를 기준으로 합니다. 기본 대시보드와 터미널 명령 GUI는 `sh`, `df`, `ps` 같은 일반적인 Linux 명령을 사용합니다. |
 | Docker | 선택 사항입니다. 서버에 Docker가 없거나 실행 권한이 없으면 Docker 위젯만 사용할 수 없음 상태로 표시됩니다. |
-| 배포 방식 | [GitHub Releases — v0.1.1](https://github.com/q09009/sshland/releases/tag/v0.1.1) |
+| 배포 방식 | [GitHub Releases — v0.1.2](https://github.com/q09009/sshland/releases/tag/v0.1.2) |
 
 ## 기술 구성
 
 - [Tauri 2](https://v2.tauri.app/) + Rust
-- React 18 + TypeScript + Vite
+- React 19 + TypeScript + Vite
 - Tailwind CSS + zustand
 - ssh2 / SFTP
 - xterm.js

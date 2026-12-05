@@ -4,8 +4,13 @@
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-05
+
 ### 추가됨
 
+- 각 파일관리자 pane에서 내 PC와 서버를 전환하고, 두 pane 사이를 끌어 PC↔서버로 복사하는 공용 파일관리자
+- 체크박스로 설정하는 서버 파일·폴더 Unix 권한 변경과 선택적 하위 항목 일괄 적용
+- 설정에서 선택하는 `sysstat`(`mpstat`·`pidstat`) 기반 CPU·프로세스 모니터링 모드와 코어별 CPU 보기
 - 빈 공간을 드래그하는 선택 사각형과 `Ctrl`/`Command`, `Shift`, 전체 선택을 이용한 파일·폴더 다중 선택
 - 현재 폴더에 이미 표시된 항목을 이름으로 즉시 거르는 가벼운 검색
 - 설정에서 현재 폴더 필터·`fd`·`find` 중 선택하는 파일 검색 방식과 옵션 클릭 시 명령 지원 여부 확인
@@ -23,6 +28,7 @@
 - 확인 기록이 없으면 현재 폴더 필터로 동작하고, 선택한 서버 검색 명령이 없으면 기존 검색 방식을 유지
 - 독립된 명령어 로그 설정 탭을 일반 설정에 합치고 `명령어 GUI`를 `터미널 명령 GUI`로 명확하게 변경
 - 설정 전체의 제목 구분선, 카드 간격·모서리·높이, 상태 배지와 목록 아이콘 정렬을 하나의 시각 규칙으로 통일
+- React 19, zustand 5, xterm.js 6, Tailwind CSS 4 등 주요 의존성 업그레이드
 
 ### 확인됨
 
@@ -34,6 +40,7 @@
 - 재귀 다운로드가 원격 심볼릭 링크를 따라 선택 범위 밖으로 벗어나거나 순환하지 않도록 사전 차단
 - 폴더를 자기 자신이나 하위 폴더로 복사·이동하는 작업을 차단
 - 검색어를 셸 인자로 안전하게 인용하고 NUL 구분 결과와 검색 루트 경계를 검증
+- 알려진 취약점이 있는 의존성 업데이트 (vite, cookie, url, libz-sys 등)
 
 ## [0.1.1] - 2026-08-28
 
@@ -71,6 +78,7 @@
 - 첫 공개 프리릴리스입니다.
 - Windows를 주 개발 환경으로 사용하며 Fedora Linux에서 수동 실행을 확인했습니다. macOS는 아직 검증하지 않았습니다.
 
-[Unreleased]: https://github.com/q09009/sshland/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/q09009/sshland/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/q09009/sshland/releases/tag/v0.1.2
 [0.1.1]: https://github.com/q09009/sshland/releases/tag/v0.1.1
 [0.1.0]: https://github.com/q09009/sshland/releases/tag/v0.1.0
