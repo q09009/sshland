@@ -15,6 +15,9 @@ updates:
         update-types: ["version-update:semver-minor"]
       - dependency-name: "@tauri-apps/cli"
         update-types: ["version-update:semver-minor"]
+      # Tauri rejects plugin npm/crate pairs on different minor releases.
+      - dependency-name: "@tauri-apps/plugin-*"
+        update-types: ["version-update:semver-minor"]
     groups:
       npm-minor-and-patch:
         patterns: ["*"]
@@ -31,6 +34,13 @@ updates:
     ignore:
       - dependency-name: tauri
         update-types: ["version-update:semver-minor"]
+      - dependency-name: "tauri-plugin-*"
+        update-types: ["version-update:semver-minor"]
+      # These must match the versions Tauri/wry use internally; bump them with Tauri.
+      - dependency-name: webview2-com
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: windows-core
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
     groups:
       cargo-minor-and-patch:
         patterns: ["*"]
