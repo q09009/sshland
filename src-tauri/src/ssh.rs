@@ -1283,9 +1283,9 @@ fn decode_text(bytes: &[u8]) -> Result<FileContent, String> {
     }
 
     // Otherwise guess the encoding and transcode to UTF-8.
-    let mut detector = chardetng::EncodingDetector::new();
+    let mut detector = chardetng::EncodingDetector::new(chardetng::Iso2022JpDetection::Allow);
     detector.feed(bytes, true);
-    let encoding = detector.guess(None, true);
+    let encoding = detector.guess(None, chardetng::Utf8Detection::Allow);
     let (text, had_errors) = encoding.decode_without_bom_handling(bytes);
     if had_errors {
         // Couldn't decode cleanly → can't safely re-encode on save.
